@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12304a">
+<title>Oil & Gas Electrical Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>آرشیو هوشمند نقشه‌های برق</h1><p>Oil & Gas Electrical Archive</p></header>
+<main>
+<section class="panel">
+<h2>افزودن مدرک</h2>
+<p>فایل PDF، Word یا Excel را از گوشی انتخاب و در آرشیو ثبت کنید.</p>
+<button id="addBtn" type="button">انتخاب و افزودن مدرک</button>
+<input id="fileInput" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.xlsm,.png,.jpg,.jpeg" hidden>
+<div id="status" role="status">هنوز فایلی اضافه نشده است.</div>
+</section>
+<section class="panel">
+<h2>جستجو در آرشیو</h2>
+<input id="searchInput" type="search" placeholder="نام فایل، تگ یا شماره مدرک">
+<div id="fileList"></div>
+</section>
+</main>
+<footer>نسخه آزمایشی اصلاح‌شده — اطلاعات در حافظه همین مرورگر ذخیره می‌شود.</footer>
+<script src="app.js"></script>
+</body>
+</html>

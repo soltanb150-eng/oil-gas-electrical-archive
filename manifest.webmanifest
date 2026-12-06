@@ -1,0 +1,10 @@
+{
+  "name": "Oil & Gas Electrical Archive",
+  "short_name": "Electrical Archive",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5f8",
+  "theme_color": "#12304a",
+  "lang": "fa",
+  "dir": "rtl"
+}
